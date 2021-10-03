@@ -1,11 +1,13 @@
 # Student Name: Sudath Nawagamuwage
+===================================
 ## Student ID: {21428786}
+=========================
 
 [Markdown Guide](https://www.markdownguide.org/getting-started/)
 
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 
-## Course: {BSc(Hons) Computing and Web Development }
+### Course: {BSc(Hons) Computing and Web Development }
 A paragraph of your interests in computing and why you enrolled in your course
 
 ## CO452 Lesson : {Fri 13:00 Derek}
