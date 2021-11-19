@@ -3,7 +3,7 @@
 
 ## Course: {BSc(Hons) Computing and Web Development }
 
-I enrolled at Buckinghamshire University as a Computing and Web development undergraduate program because I would like to learn and excelling at new technologies.I would like to develop my technical skill such as a development language such as Java, JavaScript, C#, Python, HTML, CSS and mastering more software programs.
+I enrolled at Buckinghamshire New University as a Computing and Web development undergraduate program because I would like to learn and excelling at new technologies.I would like to develop my technical skill such as a development language such as Java, JavaScript, C#, Python, HTML, CSS and mastering more software programs.
 
 ## CO452 Lesson : {Fri 13:00 Derek}
 1. [App21-01-Enrollments](https://github.com/BNU-CO452/bluej-apps21-SudathNawagamuwage21/wiki/App21-01)   
